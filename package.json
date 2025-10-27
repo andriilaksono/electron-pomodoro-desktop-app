@@ -1,0 +1,25 @@
+{
+  "name": "pomodoro",
+  "version": "0.0.1",
+  "description": "This is a pomodoro app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "electron,reactjs,typescript",
+    "build": "electron-builder"
+  },
+  "author": "andri",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "build": {
+    "appId": "com.pomodoro.app",
+    "productName": "pomodoro",
+    "directories": {
+      "output": "dist"
+    },
+    "icon": "assets/Pomodoro_icon.png"
+  }
+}

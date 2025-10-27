@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mode-switch">
+        <h1 id="focusMode" class="active" onclick="switchMode('focus')">Focus</h1>
+        <h1 id="breakMode" onclick="switchMode('break')">Break</h1>
+    </div>
+
+    <div class="timer-circle" id="timer">15:00</div>
+
+    <div class="control-buttons">
+        <button onclick="togglePauseResume()">Start</button>
+        <button onclick="restartTimer()">Restart</button>
+        <button id="chooseTimeBtn" onclick="toggleTimeMenu()">Choose Time</button>
+    </div>
+
+    <div id="timeMenu" class="time-menu hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
